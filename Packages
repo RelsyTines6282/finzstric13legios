@@ -1,0 +1,16 @@
+Package: com.finzstricproductions.legacyworldtools
+Version: 0.0.1-3+debug
+Architecture: iphoneos-arm
+Maintainer: Finzstric
+Installed-Size: 76
+Filename: debs/com.finzstricproductions.legacyworldtools_0.0.1-3+debug_iphoneos-arm.deb
+Size: 8236
+MD5sum: 05f4df2229a32e396d8766bb3544d753
+SHA1: 4d1a11be9445ac5eaa03d916c70a216b1a6aeccb
+SHA256: 2ce81d8986f6a90bea823d8a7aab16dd0766925cf762c71badf733e6b269e9ed
+Section: Utilities
+Description: This tweak adds a world editor menu to Minecraft PE! (Tested on the iPad 4th Gen on iOS 6.1.3)
+Author: Finzstric
+Icon: https://relsytines6282.github.io/finzstric13legios/icons/legacyworldtools.png
+Name: LegacyWorldTools
+

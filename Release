@@ -1,0 +1,24 @@
+Architectures: iphoneos-arm
+Date: Mon, 21 Dec 2026 07:11:17 +0000
+Label: Finzstric13LegiOS
+Origin: Finzstric13LegiOS
+MD5Sum:
+ 709423084c8925ff6b3b759923e84533              655 Packages
+ dad30ee8f2842749c3747ed392c4cde5              493 Packages.bz2
+ ef2b7c9d7cb2b43880dc31718b8ef29d              448 Packages.gz
+ 2c907397163983deebd90430e90ac736              117 Release
+SHA1:
+ 0b19e80eb914cfc745c7f1ffbc1ac801d0c81903              655 Packages
+ 97018f8188d9ee9fe91ee1d5812a7cb723e0b5eb              493 Packages.bz2
+ c1a9be537cbef4dcebfd117958ebb1974a35b716              448 Packages.gz
+ abbf190e8b70c6cbdbdfc40fd401365e209d97a4              117 Release
+SHA256:
+ 526dbf4adf77f90526de7b5a6d7932697b2fe350bc8085721819182de8eb6400              655 Packages
+ def4ebcb3eb94fd52aae6a376f01ac607dd73d100bf6d09278424453959fb6f6              493 Packages.bz2
+ a2b74bdd5824ffca2185b338f1a4a4e5a29062798cdfa0862f68a0e71f1fbba5              448 Packages.gz
+ 673f72a0fb8eac045bb39c11aefcd9ef15b104725d7f5e2a0b68f7785a4c2252              117 Release
+SHA512:
+ bc4dca590b6b37410be9fb9c1fd7c5def3ff3dc2c1cc3a4fc9cdb5d3a549154d8b71815626c5b389fa61596be9297c9fe5a0ff6befac756345da1ab19c85ab4d              655 Packages
+ da0a424ae535525b5ea070b4464f27af9ae14cff73b72bf631d4d80a3f0b564aeb08c66676254ae72aa969816ee7ab963d8242b233ce18fd8e9c78898a131112              493 Packages.bz2
+ e422bfa0ae3a46d72780ee36fbaa1f16f236e6f74ade591df2026cbbb5281035ea5b712d6a25fdfcdb810fea52880ed2c3cdefb5436ee5d1a86859ae23bc41c5              448 Packages.gz
+ 327cd3c6f9a099b77657939a4792abbd8855e246ca98941463d110528506d06cfb94dcb6009d4c19a0cb38c653b4194dff06406a2cf7478262fcd8d1ab49f2e0              117 Release
